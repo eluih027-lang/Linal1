@@ -1,0 +1,3 @@
+/Users/lulu/Desktop/gauss_lu_ready/build/CMakeFiles/gauss_lu.dir
+/Users/lulu/Desktop/gauss_lu_ready/build/CMakeFiles/edit_cache.dir
+/Users/lulu/Desktop/gauss_lu_ready/build/CMakeFiles/rebuild_cache.dir
